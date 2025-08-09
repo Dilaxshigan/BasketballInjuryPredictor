@@ -1,0 +1,6 @@
+weekly_sprints,sprint_distance,sprint_intensity,weekly_jumps,jump_intensity,weekly_running,running_intensity,fatigue_level,sleep_quality,stress_level,injury_history,injury_occurred,acute_load,chronic_load,ewma_chronic,acwr,pos_Point Guard,pos_Power Forward,pos_Shooting Guard,pos_Small Forward
+20,25,6,100,5,15,7,6,4,4,1,1,360.5,296.62,360.5,1.0,True,False,False,False
+15,20,5,80,4,12,6,5,5,3,0,0,189.2,296.62,326.24,0.5799411476213829,False,False,False,True
+10,15,4,60,3,8,5,4,3,2,1,1,82.0,296.62,277.392,0.2956105439234008,False,False,False,False
+25,30,7,120,6,18,8,7,3,5,1,1,611.4,296.62,344.1936,1.7763258817130823,False,False,True,False
+18,22,5,90,4,10,6,5,4,3,0,0,240.0,296.62,323.35488000000004,0.7422185804030543,False,True,False,False
